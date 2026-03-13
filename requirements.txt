@@ -1,0 +1,6 @@
+python-telegram-bot
+supabase
+feedparser
+beautifulsoup4
+requests
+python-dotenv
